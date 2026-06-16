@@ -1,0 +1,21 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime artifacts produced by the tool — never commit these
+canvas_backup_checkpoint.json
+canvas_backup_audit.json
+backup_log*.csv
+*.imscc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
